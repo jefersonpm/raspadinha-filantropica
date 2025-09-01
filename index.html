@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspadinha Filantrópica - Seu Jogo Reforma o Brasil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>RASPADINHA FILANTRÓPICA</h1>
+            <p class="subtitle">Seu jogo constrói o futuro da educação no Brasil.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="missao">
+            <h2><span class="highlight">Aqui, todo mundo ganha.</span> Principalmente nossas crianças.</h2>
+            <p>Nossa missão é transformar o impulso do jogo em investimento real. Cada R$ 1,00 jogado aqui não é só uma chance de ganhar prêmios de até R$ 50,00, é um tijolo a mais na reforma de uma escola pública em estado precário no Brasil.</p>
+        </section>
+
+        <section id="regras">
+            <h2>A Regra Mais Importante: Transparência Total</h2>
+            <div class="regras-container">
+                <div class="regra-item">
+                    <h3>70%</h3>
+                    <p>Vão direto para a causa: a reforma das escolas.</p>
+                </div>
+                <div class="regra-item">
+                    <h3>25%</h3>
+                    <p>Retornam para vocês em forma de prêmios instantâneos.</p>
+                </div>
+                <div class="regra-item">
+                    <h3>5%</h3>
+                    <p>Cobrem os custos para manter a plataforma no ar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="raspadinha">
+            <h2>A Rodada Atual: Rumo à Meta!</h2>
+            <p>Escolha uma célula abaixo, participe com R$ 1,00 e descubra seu prêmio na hora!</p>
+            <div id="grid-container"></div>
+            <div class="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p class="progress-text"><span id="celulas-compradas">0</span> de 500 células preenchidas</p>
+        </section>
+        
+        <section id="transparencia">
+            <h2>Mural da Transparência</h2>
+            <p>Arrecadação da Rodada: <span id="total-arrecadado">R$ 0,00</span></p>
+            <p>Valor para a Causa: <span id="valor-causa">R$ 0,00</span></p>
+            <p>Nosso Primeiro Objetivo: <strong>Identificar e reformar a primeira escola com a sua ajuda!</strong></p>
+        </section>
+    </main>
+
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title">🎉 Parabéns! 🎉</h2>
+            <p>Você raspou e ganhou:</p>
+            <p class="prize-value">R$ --,--</p>
+            <p id="modal-message">Obrigado por ajudar a educação no Brasil!</p>
+            <button id="pix-button">Pagar R$ 1,00 com Pix</button>
+            <small>Após o pagamento, seu prêmio será validado.</small>
+        </div>
+    </div>
+
+    <footer>
+        <p>Raspadinha Filantrópica &copy; 2025 - Um projeto de impacto social.</p>
+        <p><strong>Aviso Legal:</strong> Esta é uma Ação entre Amigos de caráter filantrópico. Participe pelo prazer de ajudar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
